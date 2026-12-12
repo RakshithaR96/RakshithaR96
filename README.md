@@ -25,8 +25,7 @@
 
 | | |
 |---|---|
-| **[deterministic-message-bus](https://github.com/RakshithaR96/deterministic-message-bus)**<br>`Python` `Real-time` `MIL-STD-1553B`<br>A deterministic message bus inspired by avionics data buses.<br>Built for predictable, time-bounded delivery. | **[employee-shuttle-reliability-platform](https://github.com/RakshithaR96/employee-shuttle-reliability-platform)**<br>`Python` `Backend`<br>A platform for tracking and improving<br>employee shuttle reliability. |
-| **Social Media API**<br>`FastAPI` `PostgreSQL` `JWT`<br>RESTful API with JWT authentication,<br>modular routing and post/vote features. | **Investment Portfolio Manager**<br>`PyQt5` `SQLite` `Matplotlib`<br>Desktop app for tracking and<br>visualizing investment data. |
+| **[deterministic-message-bus](https://github.com/RakshithaR96/deterministic-message-bus)**<br>`Python` `Real-time` `MIL-STD-1553B`<br>A deterministic message bus inspired by avionics data buses.<br>Built for predictable, time-bounded delivery. | **[employee-shuttle-reliability-platform](https://github.com/RakshithaR96/employee-shuttle-reliability-platform)**<br>`FastAPI` `React` `PostgreSQL`<br>Privacy-first shuttle management with event-based<br>pickup verification, alerts and analytics. |
 
 ---
 
@@ -35,9 +34,7 @@
 | Project | Stack | What it demonstrates |
 |---|---|---|
 | [deterministic-message-bus](https://github.com/RakshithaR96/deterministic-message-bus) | Python | Deterministic scheduling, bus protocols, embedded-style design |
-| [employee-shuttle-reliability-platform](https://github.com/RakshithaR96/employee-shuttle-reliability-platform) | Python | Platform design, reliability tracking, data modelling |
-| Social Media API | FastAPI · PostgreSQL · Pydantic | REST design, authentication, modular backend architecture |
-| Investment Portfolio Manager | PyQt5 · SQLite · Matplotlib | Desktop application design, data visualization |
+| [employee-shuttle-reliability-platform](https://github.com/RakshithaR96/employee-shuttle-reliability-platform) | FastAPI · React · PostgreSQL | Full-stack platform design, data modelling, CI |
 
 ---
 
@@ -72,7 +69,7 @@
 | | |
 |---|---|
 | Testing | pytest · unittest · test automation frameworks |
-| Tooling | Git · CI/CD · Docker · Docker Compose · Kubernetes · AWS (foundational) |
+| Tooling | Git · CI/CD · Docker · Docker Compose · AWS (foundational) |
 | Design | SOLID · Low-Level Design · OOP · Agile/Scrum |
 
 ---
