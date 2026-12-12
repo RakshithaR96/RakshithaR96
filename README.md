@@ -25,7 +25,8 @@
 
 | | |
 |---|---|
-| **[deterministic-message-bus](https://github.com/RakshithaR96/deterministic-message-bus)**<br>`Python` `Real-time` `MIL-STD-1553B`<br>A deterministic message bus inspired by avionics data buses.<br>Built for predictable, time-bounded delivery. | **[employee-shuttle-reliability-platform](https://github.com/RakshithaR96/employee-shuttle-reliability-platform)**<br>`FastAPI` `React` `PostgreSQL`<br>Privacy-first shuttle management with event-based<br>pickup verification, alerts and analytics. |
+| **[mil1553-bus-sentinel](https://github.com/RakshithaR96/mil1553-bus-sentinel)**<br>`Python` `MIL-STD-1553B` `Edge AI` `Security`<br>Passive intrusion monitor for avionics buses: detects<br>flooding, replay, spoofing and rogue BC commands. | **[deterministic-message-bus](https://github.com/RakshithaR96/deterministic-message-bus)**<br>`Python` `Real-time` `MIL-STD-1553B`<br>A deterministic message bus inspired by avionics data buses.<br>Built for predictable, time-bounded delivery. |
+| **[employee-shuttle-reliability-platform](https://github.com/RakshithaR96/employee-shuttle-reliability-platform)**<br>`FastAPI` `React` `PostgreSQL`<br>Privacy-first shuttle management with event-based<br>pickup verification, alerts and analytics. | |
 
 ---
 
@@ -33,6 +34,7 @@
 
 | Project | Stack | What it demonstrates |
 |---|---|---|
+| [mil1553-bus-sentinel](https://github.com/RakshithaR96/mil1553-bus-sentinel) | Python · NumPy · scikit-learn | Avionics bus security, protocol-aware anomaly detection, edge-sized ML |
 | [deterministic-message-bus](https://github.com/RakshithaR96/deterministic-message-bus) | Python | Deterministic scheduling, bus protocols, embedded-style design |
 | [employee-shuttle-reliability-platform](https://github.com/RakshithaR96/employee-shuttle-reliability-platform) | FastAPI · React · PostgreSQL | Full-stack platform design, data modelling, CI |
 
