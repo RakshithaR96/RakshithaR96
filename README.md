@@ -16,7 +16,6 @@
 - Worked on-site in **France** with system engineers to resolve protocol-level integration issues
 - 🎓 M.Tech in Embedded Systems (PES University) · B.E. in Electronics & Instrumentation (BIT)
 - 📍 Bengaluru, India
-- 🎯 Planning a move to **Canada** and open to platform, embedded and backend engineering roles
 
 💭 *Deterministic by design, validated on real hardware.*
 
@@ -79,13 +78,7 @@
 
 ---
 
-## Learning & Path
-
-| Goal | Status |
-|---|---|
-| French — DELF A1 | ✅ Appeared |
-| French — TCF Canada (target CLB 7) | 🟡 In progress |
-| Relocation to Canada | 🎯 Planned |
+## Languages
 
 🗣 English (professional) · Kannada (native) · French (learning)
 
